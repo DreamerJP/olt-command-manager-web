@@ -1,72 +1,24 @@
-# 🌐 OLT Manager (Web Version)
+# OLT Manager Web
 
-![Status](https://img.shields.io/badge/Status-Stable-success) ![Version](https://img.shields.io/badge/Version-1.7-blue)
+Monta comandos de OLT a partir de um formulário: escolhe o equipamento e a ação, preenche os campos e copia o script pronto para colar no terminal.
 
-O **OLT Manager** é uma aplicação web poderosa e leve projetada para simplificar a administração de OLTs (**Huawei**, **ZTE** e **Fiberhome**). Ele gera automaticamente scripts de comando complexos através de uma interface moderna, intuitiva e totalmente responsiva.
+**Abrir:** https://dreamerjp.github.io/olt-command-manager-web/
 
-> **Nota:** Esta é a evolução web da antiga versão em Python/Tkinter, trazendo melhorias de interface, portabilidade e novas ferramentas.
+## O que faz
 
----
+- Consulta, ativação, atualização e remoção de ONU em OLTs Huawei MA5800, ZTE C300 e C600 e Fiberhome AN5516.
+- Assistente de ativação de ONU em passos: cola o resultado da busca da OLT, escolhe o serviço do cliente e recebe o script completo.
+- A posição colada como `1/2/3:10` ou `1-2-3-10` preenche placa, porta, PON e número da ONU sozinha.
+- Confere os campos enquanto digita e marca número de série, MAC, posição ou ID em formato errado.
+- Remoção em lote: cola um log, uma tabela ou um e-mail e recebe o script de remoção só das ONUs válidas.
+- Funciona no celular e pode ser instalado como aplicativo.
 
-## ✨ Funcionalidades Principais
+## Rodar
 
-### 🚀 Geração Dinâmica de Comandos
+Abrir o `index.html` no navegador. Não precisa instalar nada.
 
-- Selecione sua OLT e o comando desejado.
-- Preencha os parâmetros e veja o script ser montado em tempo real.
-- **Validação Automática**: Campos como MAC Address e Serial Number são validados enquanto você digita.
+## Adaptar para outro provedor
 
-### 🧠 Auto-Fill Inteligente
+Os comandos seguem a configuração de um provedor (perfis, VLANs e nomes das OLTs). Para outro, basta editar `olt_commands.js`.
 
-- Copie e cole sequências como `1/2/3:10` ou `1-2-3-10` no campo **SLOT**.
-- O sistema detecta automaticamente e preenche os campos **Porta**, **PON** e **ID**.
-
-### 🛠️ Suporte Multi-Vendor
-
-Compatibilidade nativa com os principais modelos do mercado:
-
-- **Huawei** (MA5800/5600)
-- **ZTE** (C300/C600 - Firmware ULLYSES/ITAUM)
-- **Fiberhome** (AN5516)
-
-### 📦 Ferramenta de Conversão em Lote
-
-- Precisa remover 50 ONUs de uma vez?
-- Cole logs brutos, tabelas ou emails no **Conversor de Lote**.
-- O sistema filtra automaticamente as ONUs válidas e gera um script limpo para remoção em massa.
-
-### 📱 Design Responsivo e Moderno
-
-- Interface escura (**Dark Mode**) inspirada em dashboards modernos.
-- Totalmente compatível com celulares e tablets (Menu Mobile, Grids Adaptáveis).
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- **HTML5 Semantic**: Estrutura sólida.
-- **CSS3 Moderno**: Variáveis (Custom Properties), Flexbox, Grid Layout e Media Queries.
-- **Vanilla JavaScript (ES6+)**: Lógica rápida, sem frameworks pesados, rodando direto no navegador.
-- **Icons**: SVG nativo para máxima nitidez (sem dependência de fontes externas).
-
----
-
-## 🚀 Como Usar
-
-Não é necessário instalar Python, Node.js ou servidores web.
-
-1. Baixe a pasta do projeto.
-2. Abra o arquivo `index.html` em qualquer navegador moderno (Chrome, Edge, Firefox).
-3. Pronto! O sistema roda localmente e offline.
-
----
-
-## 👤 Autor
-
-Desenvolvido por **Dreamer**.
-
-📧 **Contato:** [DreamerJPMG@gmail.com](mailto:DreamerJPMG@gmail.com)
-
----
-
-_Feito com foco em produtividade para provedores de internet (ISPs)._
+Continuação do [OLT Command Manager](https://github.com/DreamerJP/olt-command-manager), versão desktop em Python.
